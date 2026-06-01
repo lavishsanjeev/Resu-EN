@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.ResuEN" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#00000000</item> <!-- Transparent status bar -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>
